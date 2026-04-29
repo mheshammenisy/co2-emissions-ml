@@ -16,6 +16,11 @@ Variables used for modeling:
 CO₂ emissions are measured in **million tonnes per year**.
 
 ---
+## Live Demo
+
+Interactive Streamlit app:  
+https://co2-emissions-ml-ajtcsjrfa3sc2ga6nang9p.streamlit.app/
+---
 
 # Project Workflow
 
@@ -43,6 +48,17 @@ The project generates several visual insights:
 
 All figures are stored in the **visuals/** folder.
 
+---
+## Key Visuals
+
+### Global CO₂ Emissions Trend
+![Global CO2 Trend](visuals/global_co2_trend.png)
+
+### Correlation Heatmap
+![Correlation Heatmap](visuals/correlation_heatmap.png)
+
+### Feature Importance
+![Feature Importance](visuals/feature_importance.png)
 ---
 
 # Machine Learning Model
