@@ -160,3 +160,10 @@ co2-emissions-ml
 - Streamlit
 
 A manual validation test using Egypt’s 2022 energy consumption showed that correct unit conversion is critical. After converting 4.006 quadrillion BTU to approximately 1174 TWh, the model predicted around 0.28 Gt CO₂, close to Egypt’s real annual emissions.
+=======
+
+## License
+
+This project is licensed under the MIT License. See the `LICENSE` file for details.
+
+Dataset source: Our World in Data. Please refer to their data license and citation requirements when reusing the dataset.
